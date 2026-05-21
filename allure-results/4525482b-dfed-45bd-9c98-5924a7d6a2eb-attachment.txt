@@ -1,0 +1,4 @@
+[32mINFO    [0m Hybrid_Framework:test_hybrid_flow.py:45 Website Opened
+[32mINFO    [0m Hybrid_Framework:test_hybrid_flow.py:54 Login Attempted: problem_user
+[32mINFO    [0m Hybrid_Framework:test_hybrid_flow.py:68 Item Added To Cart
+[32mINFO    [0m Hybrid_Framework:test_hybrid_flow.py:93 Test Passed For: problem_user
